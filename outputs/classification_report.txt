@@ -1,0 +1,12 @@
+Overall Accuracy: 31.25%
+
+                   precision    recall  f1-score   support
+
+Early_Leaf_Blight     0.5000    0.5000    0.5000         4
+          Healthy     0.0000    0.0000    0.0000         4
+        Leaf_Spot     0.0000    0.0000    0.0000         4
+             Rust     0.3000    0.7500    0.4286         4
+
+         accuracy                         0.3125        16
+        macro avg     0.2000    0.3125    0.2321        16
+     weighted avg     0.2000    0.3125    0.2321        16
